@@ -1,0 +1,33 @@
+/loginArea
+├── app.js                   # Ponto de entrada da aplicação
+├── package.json
+├── .env.example
+├── /config
+│   └── database.js          # Configuração do banco de dados
+├── /controllers
+│   ├── authController.js    # Lógica de login, cadastro, logout
+│   └── publicController.js  # Lógica da página principal
+├── /middlewares
+│   ├── authMiddleware.js    # Middleware de verificação de token
+│   └── errorHandler.js      # Middleware de tratamento de erros
+├── /models
+│   └── User.js              # Schema do usuário (Mongoose)
+├── /node_modules
+├── /public
+│   ├── /css
+│   │   ├── main.css
+│   │   └── style.css
+│   ├── /js
+│   └── /images
+├── /routes
+│   ├── authRoutes.js        # Rotas de autenticação (login, cadastro)
+│   └── publicRoutes.js      # Rotas públicas (página principal)
+└── /views
+│   ├── /auth
+│   │   ├── login.ejs
+│   │   └── register.ejs
+│   ├── index.ejs
+│   └── layout.ejs           # Layout base para as outras views
+└── /tests
+    └── /unit
+        └── user.test.js
